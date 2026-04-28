@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Aventura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CAPA -->
+    <div id="passo-0" class="passo ativo capa">
+        <h1>🌅 Aventura na Cidade Perdida</h1>
+        <p>Prepare-se para dias de luta e dias de glória...</p>
+        <button class="btn-avancar" data-avancar="1">Iniciar</button>
+    </div>
+
+    <!-- PASSO 1 -->
+    <div id="passo-1" class="passo">
+        <p>Você acorda em um lugar estranho...</p>
+        <button class="btn-avancar" data-avancar="2">Avançar</button>
+    </div>
+
+    <!-- PASSO 2 -->
+    <div id="passo-2" class="passo">
+        <p>Você encontra uma encruzilhada.</p>
+        <button class="btn-voltar" data-voltar="1">Voltar</button>
+        <button class="btn-avancar" data-avancar="3">Avançar</button>
+    </div>
+
+    <!-- PASSO 3 -->
+    <div id="passo-3" class="passo">
+        <p>Fim da jornada!</p>
+        <button class="btn-voltar" data-voltar="2">Voltar</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
